@@ -1,12 +1,27 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import AboutSection from "@/components/AboutSection";
+import MenuSection from "@/components/MenuSection";
+import WhyChooseUs from "@/components/WhyChooseUs";
+import ReviewsSection from "@/components/ReviewsSection";
+import CateringSection from "@/components/CateringSection";
+import LocationSection from "@/components/LocationSection";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <HeroSection />
+      <div id="about"><AboutSection /></div>
+      <div id="menu"><MenuSection /></div>
+      <WhyChooseUs />
+      <div id="reviews"><ReviewsSection /></div>
+      <div id="catering"><CateringSection /></div>
+      <div id="location"><LocationSection /></div>
+      <Footer />
+      {/* Spacer for mobile sticky CTA */}
+      <div className="h-16 md:hidden" />
     </div>
   );
 };
