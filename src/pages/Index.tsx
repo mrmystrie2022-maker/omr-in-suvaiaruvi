@@ -5,6 +5,7 @@ import MenuSection from "@/components/MenuSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import ReviewsSection from "@/components/ReviewsSection";
 import CateringSection from "@/components/CateringSection";
+import SubscriptionSection from "@/components/SubscriptionSection";
 import LocationSection from "@/components/LocationSection";
 import Footer from "@/components/Footer";
 
@@ -18,6 +19,7 @@ const Index = () => {
       <WhyChooseUs />
       <div id="reviews"><ReviewsSection /></div>
       <div id="catering"><CateringSection /></div>
+      <div id="subscription"><SubscriptionSection /></div>
       <div id="location"><LocationSection /></div>
       <Footer />
       {/* Spacer for mobile sticky CTA */}
