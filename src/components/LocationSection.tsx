@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Phone } from "lucide-react";
+import { MapPin, Phone, Clock } from "lucide-react";
 
 const LocationSection = () => {
   return (
@@ -14,7 +14,7 @@ const LocationSection = () => {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8 max-w-6xl mx-auto">
         <div className="md:col-span-7 rounded-2xl overflow-hidden shadow-elevated aspect-[16/10]">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.8!2d80.226!3d12.901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU0JzAzLjYiTiA4MMKwMTMnMzMuNiJF!5e0!3m2!1sen!2sin!4v1"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.0!2d80.2278!3d12.8996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d9b14c1bcef%3A0x3c1f02e68dab3d40!2sHOTEL%20OMR%20-%20Suvai%20Aruvi!5e0!3m2!1sen!2sin!4v1"
             width="100%"
             height="100%"
             style={{ border: 0 }}
@@ -35,13 +35,17 @@ const LocationSection = () => {
           <div className="bg-card rounded-2xl p-8 shadow-soft">
             <h3 className="font-display text-xl font-semibold text-foreground mb-4">HOTEL OMR – Suvai Aruvi</h3>
             <p className="text-muted-foreground mb-2">
-              W65M+F2H Lakshmi Nagar, S 2nd St, Laxmi Nagar Extension, Sholinganallur, Chennai, Tamil Nadu 600119
+              Sholinganallur, Chennai, Tamil Nadu 600119
             </p>
-            <p className="text-muted-foreground mb-6">Open daily · Closes at 10 PM</p>
+
+            <div className="flex items-center gap-2 text-muted-foreground mb-6">
+              <Clock className="w-4 h-4 text-primary" />
+              <span>7:00 AM – 10:00 PM · Open All Days</span>
+            </div>
 
             <div className="flex flex-col gap-3">
               <motion.a
-                href="https://maps.google.com/?q=W65M+F2H+Sholinganallur+Chennai"
+                href="https://maps.app.goo.gl/PgUhKAMpFXJXipEaA"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.02, y: -2 }}
