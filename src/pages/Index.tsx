@@ -19,6 +19,7 @@ const Index = () => {
       <WhyChooseUs />
       <div id="reviews"><ReviewsSection /></div>
       <div id="catering"><CateringSection /></div>
+      <div id="subscription"><SubscriptionSection /></div>
       <div id="location"><LocationSection /></div>
       <Footer />
       {/* Spacer for mobile sticky CTA */}
