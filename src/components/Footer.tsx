@@ -32,15 +32,14 @@ const Footer = () => {
 
           <div>
             <h4 className="font-display text-lg font-semibold text-primary-foreground mb-4">Contact</h4>
-            <p className="text-sm mb-1">W65M+F2H Lakshmi Nagar, S 2nd St</p>
             <p className="text-sm mb-1">Sholinganallur, Chennai 600119</p>
             <p className="text-sm mb-1">Phone: +91 88386 84126</p>
           </div>
 
           <div>
-            <h4 className="font-display text-lg font-semibold text-primary-foreground mb-4">Hours</h4>
-            <p className="text-sm mb-1">Open Daily</p>
-            <p className="text-sm">Closes at 10 PM</p>
+            <h4 className="font-display text-lg font-semibold text-primary-foreground mb-4">Opening Hours</h4>
+            <p className="text-sm mb-1">7:00 AM – 10:00 PM</p>
+            <p className="text-sm">Open All Days</p>
           </div>
         </div>
 
