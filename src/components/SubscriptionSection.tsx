@@ -33,7 +33,7 @@ const SubscriptionSection = () => {
           <div className="bg-primary/10 px-8 py-6 text-center">
             <p className="text-sm font-medium text-primary uppercase tracking-wide mb-1">Monthly Subscription</p>
             <div className="flex items-baseline justify-center gap-1">
-              <span className="font-display text-5xl font-semibold text-foreground">₹3500</span>
+              <span className="font-display text-5xl font-semibold text-foreground">₹2500</span>
               <span className="text-muted-foreground text-base">/month</span>
             </div>
           </div>
