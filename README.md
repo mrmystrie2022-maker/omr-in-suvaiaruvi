@@ -1,73 +1,26 @@
-# Welcome to your Lovable project
+# Suvai Aruvi Kitchen
 
-## Project info
+BUSINESS INFORMATION Business Name: HOTEL OMR – Suvai Aruvi Category: Restaurant / Catering Food & Drink Supplier Tagline: Authentic Home-Style South Indian Food Description: HOTEL OMR – Suvai Aruvi is a highly rated local restaurant in Sholinganallur, Chennai known for delivering authentic, home-style South Indian meals at affordable prices. The restaurant is praised for its homely taste, fresh preparation, and value for money. It also provides catering services for small gatherings and events. Address: W65M+F2H Lakshmi Nagar, S 2nd St, Laxmi Nagar Extension, Sholinganallur, Chennai, Tamil Nadu 600119 Phone: +91 88386 84126 Rating: 4.8 / 5 (39 Reviews) Review Highlights: • Customers love the home-cooked taste • Known for good quality food at reasonable prices • Popular among local residents and office workers • Highly rated for authentic flavor and satisfying meals Working Hours: Open daily Closes at 10 PM City: Chennai Target Audience: • Local residents • IT employees in OMR area • Students • Families • Small event organizers looking for catering Special Features: • Home-style cooking • Affordable meals • Catering services available • Local neighborhood favorite STEP 1 — BUSINESS POSITIONING Target Customer Persona Busy professionals, students, and families in the OMR/Sholinganallur area looking for affordable, authentic, home-style meals without cooking at home. Unique Selling Proposition Authentic home-style South Indian meals with restaurant convenience, offered at budget-friendly prices. Emotional Marketing Angle “Food that tastes like home.” Comfort, nostalgia, and trust are the emotional drivers. Competitive Positioning Position the restaurant as a trusted neighborhood kitchen rather than a luxury restaurant. Emphasize authenticity, warmth, and consistent quality. STEP 2 — WEBSITE DESIGN DIRECTION Brand Tone & Voice Warm Authentic Local Friendly Trustworthy Avoid corporate tone. The copy should feel welcoming and genuine. Color Palette (Minimal & Premium) Primary: Deep Curry Orange (#D97706) Secondary: Warm Cream (#FFF7ED) Accent: Leaf Green (#15803D) Text: Charcoal Black (#1F2933) Background: Soft Beige (#FAF6F0) The palette should feel warm, food-inspired, and premium but simple. Typography Headings: Poppins SemiBold Body Text: Inter Regular Accent Text: Playfair Display for elegant headings Typography should feel modern and readable on mobile screens. WEBSITE STRUCTURE 1️⃣ Hero Section (Conversion Focus) Large food background image showing authentic South Indian meals. Headline: Home-Style Food in the Heart of OMR Subheadline: Authentic South Indian meals cooked fresh every day. Loved by locals across Sholinganallur. Primary CTA Button: Call to Order Secondary CTA: Get Directions Trust indicators below CTA: ⭐ 4.8 Rating 🍽 Authentic Taste 📍 Sholinganallur Local Favorite 2️⃣ About Section Headline: A Taste of Home in Every Meal Short story about the restaurant serving simple, authentic meals with homely flavors. Highlight points: ✔ Freshly cooked daily ✔ Authentic South Indian recipes ✔ Affordable pricing ✔ Loved by the neighborhood Include warm food imagery. 3️⃣ Menu / Services Section Headline: Our Specialties Grid layout with icons. Sections may include: 🍛 South Indian Meals 🍚 Variety Rice 🥘 Homemade Curries 🍽 Catering Services Each item should emphasize fresh preparation and authentic taste. CTA below menu: Call Now to Place Your Order 4️⃣ Why Choose Us Three-column feature section. Authentic Home Taste Food prepared with traditional recipes. Affordable Prices Quality meals without high restaurant prices. Local Favorite Trusted by residents and office workers around OMR. 5️⃣ Customer Reviews Highlight rating: ⭐ 4.8 / 5 Customer Rating Show testimonial cards: “Good home cooked food in Sholinganallur.” “Best food at the best price.” “Feels like eating at home.” 6️⃣ Catering Section Headline: Catering for Small Events & Gatherings Description explaining that the restaurant provides catering for small family events and office functions. CTA: Call to Discuss Catering 7️⃣ Location Section Embed Google map style layout. Address displayed clearly. Buttons: 📍 Get Directions 📞 Call Now 8️⃣ Footer Include: Business Name Address Phone Number Opening Hours Social Media Icons Quick Links Add a final CTA bar: Hungry? Call Now and Enjoy Home-Style Meals Today. DESIGN REQUIREMENTS • Mobile-first responsive design • Clean spacing and modern grid layout • Subtle food photography • Soft shadows and rounded cards • Sticky call button for mobile • Fast loading optimized layout • Premium restaurant aesthetic ⚠️ Final instruction for the AI builder: Design the site like a high-end local restaurant brand website built by a professional UI/UX agency, not a generic template.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This project was built with [Lovable](https://lovable.dev).
 
-## How can I edit this code?
+**Live app**: https://omr-in-suvaiaruvi.lovable.app
 
-There are several ways of editing your application.
+## Build with Lovable
 
-**Use Lovable**
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/a38fb47e-d9e3-466b-a278-082dd1cceda9).
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
-Changes made via Lovable will be committed automatically to this repo.
+## Development
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
